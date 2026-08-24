@@ -1,0 +1,20 @@
+[project]
+name = "airflowtrain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ehampala", email = "125228948+ehampala@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "airflow-operators>=0.11.0",
+    "apache-airflow>=3.3.1",
+]
+
+[project.scripts]
+airflowtrain = "airflowtrain:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
